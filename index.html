@@ -1,22 +1,22 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>My First Vite App</title>
-    <link rel="stylesheet" href="/src/styles.css" />
-    <script type="module" src="/src/app.js"></script>
-  </head>
 
-  <!-- STEP 6: add Tailwind classes to <body>: container mx-auto bg-slate-300 -->
-  <body>
-    <div class="container mx-auto bg-slate-300">
-    <!-- STEP 6: change the <h1> text to "My favourite locations"
-         and give it the classes: text-2xl text-center -->
-    <h1 class="text-2xl text-center">My favourite locations</h1>
-
-    <div id="map" class="h-[80vh]"></div>
-
-    <!-- STEP 6: below the <h1>, add an empty <div> with id="map"
-         and the class h-[80vh] (Leaflet draws the map inside it) -->
-  </body>
+<head>
+  <meta charset="utf-8" />
+  <title>My First Vite App</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+  <script type="module" src="/src/app.js"></script>
+</head>
 </html>
+<!-- STEP 6: add Tailwind classes to <body>: container mx-auto bg-slate-300 -->
+<body class="min-h-screen bg-stone-100 font-sans text-stone-900 antialiased">
+  <main class="mx-auto max-w-5xl px-4 py-10">
+    <!-- STEP 6: change the <h1> text to "My favourite locations"
+           and give it the classes: text-2xl text-center -->
+    <h1 class="font-display text-5xl tracking-tight">My favourite locations</h1>
+    <p class="mt-2 text-stone-500">Favourite spots around Berlin.</p>
+    <!-- STEP 6: below the <h1>, add an empty <div> with id="map"
+           and the class h-[80vh] (Leaflet draws the map inside it) -->
+    <div id="map" class="mt-8 h-[75vh] overflow-hidden rounded-2xl ring-1 ring-stone-300 shadow-xl"></div>
+  </main>
+</body>

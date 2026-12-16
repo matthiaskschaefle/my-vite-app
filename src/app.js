@@ -82,14 +82,14 @@ const myLocations = [
         image: "https://commons.wikimedia.org/wiki/Special:FilePath/Wiener_Schnitzel,_Aachen.jpg?width=400",
     },
     {
-        name: "New German Home",
+        name: "Home",
         location: [52.41, 13.55],
-        description: "The house we got in 2026",
-        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Johannisthal_Melli-Beese-Stra%C3%9Fe.JPG?width=400",
+        description: "Somewhere in Berlin",
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Berlin_Skyline_Fernsehturm_02.jpg?width=400",
         credit: {
-            author: "Fridolin freudenfett",
+            author: "H.Helmlechner",
             license: "CC BY-SA 4.0",
-            page: "https://commons.wikimedia.org/wiki/File:Johannisthal_Melli-Beese-Stra%C3%9Fe.JPG",
+            page: "https://commons.wikimedia.org/wiki/File:Berlin_Skyline_Fernsehturm_02.jpg",
         },
     },
 ];
